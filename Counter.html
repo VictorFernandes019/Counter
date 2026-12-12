@@ -83,7 +83,7 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 .tr:active .tt{color:var(--or)}
 .tr.fu{opacity:.55;cursor:default}
 .mrq{display:grid;gap:14px;margin-top:34px}
-@media(min-width:760px){.mrq{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:760px){.mrq{grid-template-columns:repeat(2,1fr)}}
 .mq{border:1px solid var(--ink);background:#f4ead2;padding:20px 18px;position:relative;outline:1px solid var(--ln);outline-offset:-6px;box-shadow:4px 4px 0 var(--ln)}
 .mq .d{font:.62rem "Special Elite";letter-spacing:.2em;color:var(--rd);text-transform:uppercase}.mq b{display:block;font:700 1.25rem "Old Standard TT";margin:5px 0 2px}.mq p{font:italic 500 1.15rem "Cormorant Garamond";color:var(--mu)}
 /* colofão */
@@ -271,7 +271,9 @@ var PHOTOS=[
  {f:"img/foto51.jpeg",d:"2026-11-15",c:""},
  {f:"img/foto52.jpeg",d:"2026-11-15",c:""},
  {f:"img/foto53.jpeg",d:"2026-11-15",c:""},
- {f:"img/foto54.jpeg",d:"2026-11-15",c:""}
+ {f:"img/foto54.jpeg",d:"2026-11-15",c:""},
+  {f:"img/foto55.jpeg",d:"2026-12-15",c:""},
+   {f:"img/foto56.jpeg",d:"2026-12-15",c:""}
  /* ↓ fotos novas aqui */
 ];
 var SONGS=[
@@ -282,10 +284,11 @@ var SONGS=[
 var LETTERS=[
  {d:"2026-11-25",t:"Carta de 10 meses",p:[
   "Karla,",
-  "Fiz as contas, porque é o que eu sei fazer quando não sei o que dizer.",
-  "De 25 de janeiro até hoje são 304 dias. Dá 7.296 horas. Não achei nenhuma em que eu me arrependesse de ter dado atenção àquela curtida.",
-  "A gente tem dois dias de festa por mês, o 15 e o 25. Para quem achava que dia útil era o máximo que a vida oferecia, eu tô muito bem de feriado.",
-  "Toda vez que eu somo você, dá mais do que eu tinha previsto. Então vou parar de calcular e só te dizer: feliz 10 meses. Te amo."],s:"Vitinho"}
+  "Dia 15 de novembro de 2025 eu conheci você. Dois meses e pouco depois, no dia 25 de janeiro, você virou minha namorada. Se alguém tivesse me contado isso antes, eu ia achar bom demais pra ser verdade.",
+  "Hoje são dez meses, e eu continuo com a mesma sensação do começo: a de que tirei a sorte grande.",
+  "Obrigado por ser o meu descanso, o meu motivo de sorrir sem querer e a pessoa que eu mais quero ver quando o dia acaba.",
+  "Eu não prometo um namoro perfeito. Prometo ficar, rir junto e continuar escolhendo você, no dia 15, no dia 25 e em todos os outros também.",
+  "Feliz 10 meses, minha Pitanguinha. Te amo."],s:"Vitinho"}
  /* ↓ cartas novas aqui */
 ];
 
@@ -376,7 +379,7 @@ window.addEventListener("scroll",function(){var ids=["topo","historia","numeros"
 $("go").onclick=function(){$("in").className="op";if(!au.src)shuf();setTimeout(function(){document.body.className=""},1400);setTimeout(function(){$("in").className="off";burst(14)},2600)};
 /* ---------- índice ---------- */
 function rom(n){var r=[["X",10],["IX",9],["V",5],["IV",4],["I",1]],o="";r.forEach(function(x){while(n>=x[1]){o+=x[0];n-=x[1]}});return o}
-(function(){var by={},h="",y=2025,m=10,n=1,end=NOW.getFullYear()*12+NOW.getMonth();
+(function(){var by={},h="",y=2026,m=10,n=1,end=NOW.getFullYear()*12+NOW.getMonth();
  PHOTOS.forEach(function(p){var k=p.d.slice(0,7);(by[k]=by[k]||[]).push(p)});
  while(y*12+m<=end){var k=y+"-"+p2(m+1),c=(by[k]||[]).length;
   h+="<button class='tr' data-ep='"+k+"'><span class='tn'>Capítulo "+rom(n)+"</span><span class='tt'>"+MN[m]+" de "+y+"</span><span class='dd'></span><span class='tp'>"+(c?c+(c>1?" pranchas":" prancha"):"em branco")+"</span></button>";
@@ -384,10 +387,10 @@ function rom(n){var r=[["X",10],["IX",9],["V",5],["IV",4],["I",1]],o="";r.forEac
  h+="<div class='tr fu'><span class='tn'>Capítulo "+rom(n)+"</span><span class='tt'>a ser escrito</span><span class='dd'></span><span class='tp'>em breve</span></div>";
  $("eps").innerHTML=h;
  $("eps").addEventListener("click",function(e){var t=e.target;while(t&&t!==this&&!t.getAttribute("data-ep"))t=t.parentNode;if(!t||t===this)return;var k=t.getAttribute("data-ep"),b=document.querySelector("#bars [data-k='"+k+"']");if(b)b.click();else $("all").click();$("fotos").scrollIntoView()});
- var M=[["15 · NOV · 2025","Prólogo","A gente se conheceu."],["25 · JAN · 2026","Primeiro capítulo","Começamos a namorar."],["15 e 25 · TODO MÊS","Dias de festa","Duas comemorações por mês, todo mês."]],g="";
+ var M=[["25 · JAN · 2026","Primeiro capítulo","Começamos a namorar."],["15 e 25 · TODO MÊS","Dias de festa","Duas comemorações por mês, todo mês."]],g="";
  M.forEach(function(x){g+="<div class='mq'><div class='d'>"+x[0]+"</div><b>"+x[1]+"</b><p>"+x[2]+"</p></div>"});$("mrq").innerHTML=g})();
 /* ---------- cartão de empréstimo ---------- */
-(function(){var L=[],d=new Date(START);var lim=new Date(NOW.getFullYear(),NOW.getMonth(),NOW.getDate());
+(function(){var L=[],d=new Date(2026,10,1);var lim=new Date(NOW.getFullYear(),NOW.getMonth(),NOW.getDate());
  while(d<=lim){var x=d.getDate();if(x===15||x===25)L.push(new Date(d));d.setDate(d.getDate()+1)}
  L=L.slice(-8);var h="",M3=["JAN","FEV","MAR","ABR","MAI","JUN","JUL","AGO","SET","OUT","NOV","DEZ"];
  L.forEach(function(x,i){h+="<div class='ln'><span class='st' style='--r:"+((i%3-1)*2.2)+"deg'>"+p2(x.getDate())+" "+M3[x.getMonth()]+" "+x.getFullYear()+"</span><em>Karla &amp; Vitinho</em></div>"});
