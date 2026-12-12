@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#efe3c9">
+<title>Capítulo 2 · A Gente Continua</title>
+<link href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=IM+Fell+English:ital@0;1&family=Special+Elite&family=Josefin+Sans:wght@400;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+<style>
+:root{--pa:#efe3c9;--pa2:#e3d3b0;--ink:#2b2118;--or:#d9622b;--tl:#2e6b60;--rd:#a8322d;--nv:#243b5e;--mu:#7a6650;--ln:rgba(43,33,24,.3)}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{background:var(--pa);color:var(--ink);font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:1.15rem;line-height:1.55;overflow-x:hidden;padding-bottom:92px}
+body.lock{overflow:hidden;height:100vh}
+body:before{content:"";position:fixed;inset:8px;border:1px solid var(--ink);outline:1px solid var(--ink);outline-offset:-5px;pointer-events:none;z-index:300;opacity:.55}
+body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:299;opacity:.28;mix-blend-mode:multiply;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .4  0 0 0 0 .3  0 0 0 0 .2  0 0 0 .6 0'/></filter><rect width='220' height='220' filter='url(%23n)'/></svg>"),radial-gradient(ellipse at center,transparent 55%,rgba(90,60,20,.28))}
+main,header,section{position:relative;z-index:1}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+.tw{font-family:"Special Elite","Courier New",monospace;letter-spacing:.04em}
+.ser{font-family:"Old Standard TT",Georgia,serif}
+.fell{font-family:"IM Fell English",Georgia,serif}
+.gill{font-family:"Josefin Sans",sans-serif}
+/* ===== capa de livro de bolso ===== */
+#in{position:fixed;inset:0;z-index:100;background:radial-gradient(ellipse at center,#33453b,#16201b);display:flex;align-items:center;justify-content:center;perspective:1600px;transition:opacity .9s,visibility .9s}
+#in.off{opacity:0;visibility:hidden;pointer-events:none}
+.bk{position:relative;width:min(78vw,340px);aspect-ratio:2/3;transform-style:preserve-3d;transform:rotateY(-12deg) rotateX(4deg);transition:transform 1.6s cubic-bezier(.6,0,.2,1)}
+#in.op .bk{transform:rotateY(0) rotateX(0) translateX(min(20vw,85px))}
+.pg1{position:absolute;inset:0;background:var(--pa);border:1px solid #0003;padding:22px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-shadow:0 30px 60px #000a}
+.pg1 small{font:.7rem "Special Elite";letter-spacing:.3em;color:var(--mu)}
+.pg1 .ex{font:italic 1.8rem "IM Fell English";margin:10px 0}
+.cov{position:absolute;inset:0;transform-origin:left center;transition:transform 1.8s cubic-bezier(.6,0,.2,1);backface-visibility:hidden;box-shadow:0 30px 60px #000a;overflow:hidden;display:flex;flex-direction:column;border-radius:2px 6px 6px 2px}
+#in.op .cov{transform:rotateY(-168deg)}
+.cov .bd{flex:0 0 27%;background:var(--or);display:flex;align-items:center;justify-content:center;color:var(--pa);position:relative}
+.cov .bd.b{flex:0 0 22%;flex-direction:column;gap:2px;text-align:center}
+.cov .md{flex:1;background:var(--pa);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:12px;border-top:3px solid var(--ink);border-bottom:3px solid var(--ink)}
+.cov .lg{width:54px;height:54px;border-radius:50%;border:2px solid var(--pa);display:flex;align-items:center;justify-content:center;font:700 1.15rem "Old Standard TT";letter-spacing:.02em}
+.cov .rm{position:absolute;top:10px;left:14px;right:14px;display:flex;justify-content:space-between;font:600 .52rem "Josefin Sans";letter-spacing:.24em;text-transform:uppercase;color:var(--pa)}
+.cov .md h1{font:700 clamp(1.7rem,8.4vw,2.6rem)/1 "Old Standard TT";letter-spacing:-.01em}
+.cov .md h1 em{display:block;font:italic 400 .8em "IM Fell English";color:var(--or);margin-top:2px}
+.cov .md p{font:600 .62rem "Josefin Sans";letter-spacing:.3em;text-transform:uppercase;color:var(--mu);margin-top:12px}
+.cov .bd.b b{font:600 .72rem "Josefin Sans";letter-spacing:.3em;text-transform:uppercase}.cov .bd.b span{font:italic .95rem "IM Fell English"}
+.cov:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.35),transparent 7%,transparent 92%,rgba(0,0,0,.12));pointer-events:none}
+#hint{position:absolute;bottom:7vh;left:0;right:0;text-align:center;color:#efe3c9cc;font:.72rem "Special Elite";letter-spacing:.3em;text-transform:uppercase;animation:hn 2s infinite;transition:opacity .5s}
+@keyframes hn{50%{opacity:.4}}
+#in.op #hint{opacity:0}
+#in .tap{position:absolute;inset:0;z-index:5;cursor:pointer}
+/* ===== nav ===== */
+#nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:50;display:flex;max-width:92vw;overflow-x:auto;scrollbar-width:none;background:var(--pa);border:1px solid var(--ink);box-shadow:3px 3px 0 var(--ln)}
+#nav::-webkit-scrollbar{display:none}
+#nav a{color:var(--ink);text-decoration:none;font:600 .62rem "Josefin Sans";letter-spacing:.22em;text-transform:uppercase;padding:11px 14px;white-space:nowrap;border-right:1px solid var(--ln)}
+#nav a:last-child{border:0}#nav a.on{background:var(--ink);color:var(--pa)}
+/* ===== hero ===== */
+.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;text-align:center;padding:96px 26px 50px}
+.exl{width:min(84vw,330px);border:1px solid var(--ink);outline:1px solid var(--ink);outline-offset:-7px;padding:26px 20px 22px;background:linear-gradient(180deg,#f4ead2,#e9dbbb);position:relative}
+.exl:before,.exl:after{content:"❦";position:absolute;left:50%;transform:translateX(-50%);color:var(--or);font-size:1.1rem;background:#f1e5c8;padding:0 8px}
+.exl:before{top:-12px}.exl:after{bottom:-12px;transform:translateX(-50%) rotate(180deg)}
+.exl .t{font:.62rem "Special Elite";letter-spacing:.5em;color:var(--mu)}
+.oval{width:min(46vw,170px);aspect-ratio:3/4;margin:14px auto;border-radius:50%;border:1px solid var(--ink);padding:6px;background:var(--pa);box-shadow:0 0 0 5px var(--pa),0 0 0 6px var(--ink)}
+.oval>div{width:100%;height:100%;border-radius:50%;overflow:hidden;background:var(--pa2);display:flex;align-items:center;justify-content:center;font:italic 1rem "IM Fell English";color:var(--mu);text-align:center;padding:14px;position:relative}
+.oval img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:sepia(.55) contrast(1.05) saturate(.8);transition:opacity 1s}
+.exl .nm{font:italic 1.9rem/1.1 "IM Fell English"}.exl .nm2{font:600 .66rem "Josefin Sans";letter-spacing:.34em;text-transform:uppercase;color:var(--rd);margin-top:4px}
+.hero h1{font:700 clamp(2.5rem,12vw,5.2rem)/1 "Old Standard TT";margin:34px 0 4px;letter-spacing:-.02em}
+.hero h1 em{display:block;font:italic 400 .86em "IM Fell English";color:var(--or)}
+.hero h2{font:italic 500 1.3rem "Cormorant Garamond";color:var(--mu);max-width:380px}
+.cnt{display:flex;margin-top:30px;border:1px solid var(--ink);background:#f4ead2;box-shadow:4px 4px 0 var(--ln)}
+.cnt div{padding:12px 14px;min-width:68px;border-right:1px solid var(--ink)}.cnt div:last-child{border:0}
+.cnt b{display:block;font:400 1.5rem "Special Elite";color:var(--rd)}.cnt small{font:600 .55rem "Josefin Sans";letter-spacing:.26em;text-transform:uppercase;color:var(--mu)}
+.since{margin-top:12px;font:.68rem "Special Elite";letter-spacing:.14em;color:var(--mu);text-transform:uppercase}
+/* ===== seções ===== */
+.wrap{max-width:980px;margin:0 auto;padding:0 26px}
+.sec{padding:92px 0 14px}
+.sh{text-align:center;margin-bottom:30px}
+.sh .cp1{font:.68rem "Special Elite";letter-spacing:.4em;color:var(--rd);text-transform:uppercase}
+.sh h2{font:700 clamp(2rem,8vw,3.2rem)/1.05 "Old Standard TT";margin:10px 0 4px}
+.sh h2 em{font:italic 400 1em "IM Fell English";color:var(--or)}
+.sh p{font:italic 500 1.25rem "Cormorant Garamond";color:var(--mu);max-width:460px;margin:6px auto 0}
+.fl{color:var(--or);letter-spacing:.8em;margin-top:8px;font-size:.9rem}
+/* índice */
+.toc{max-width:640px;margin:0 auto}
+.tr{display:flex;align-items:baseline;gap:8px;width:100%;text-align:left;padding:11px 2px}
+.tr .tn{font:600 .62rem "Josefin Sans";letter-spacing:.2em;color:var(--rd);text-transform:uppercase;white-space:nowrap;min-width:92px}
+.tr .tt{font:700 1.15rem "Old Standard TT";white-space:nowrap}
+.tr .dd{flex:1;border-bottom:2px dotted var(--ln);transform:translateY(-4px);min-width:20px}
+.tr .tp{font:.74rem "Special Elite";color:var(--mu);white-space:nowrap}
+.tr:active .tt{color:var(--or)}
+.tr.fu{opacity:.55;cursor:default}
+.mrq{display:grid;gap:14px;margin-top:34px}
+@media(min-width:760px){.mrq{grid-template-columns:repeat(3,1fr)}}
+.mq{border:1px solid var(--ink);background:#f4ead2;padding:20px 18px;position:relative;outline:1px solid var(--ln);outline-offset:-6px;box-shadow:4px 4px 0 var(--ln)}
+.mq .d{font:.62rem "Special Elite";letter-spacing:.2em;color:var(--rd);text-transform:uppercase}.mq b{display:block;font:700 1.25rem "Old Standard TT";margin:5px 0 2px}.mq p{font:italic 500 1.15rem "Cormorant Garamond";color:var(--mu)}
+/* colofão */
+.bento{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(min-width:760px){.bento{grid-template-columns:repeat(3,1fr)}}
+.bc{border:1px solid var(--ink);background:#f4ead2;padding:22px 12px;text-align:center;outline:1px solid var(--ln);outline-offset:-6px;box-shadow:4px 4px 0 var(--ln)}
+.bc.w{grid-column:span 2}@media(min-width:760px){.bc.w{grid-column:span 1}}
+.bc .n{font:700 clamp(2.2rem,9vw,3.2rem)/1.1 "Old Standard TT";color:var(--or)}
+.bc:nth-child(2n) .n{color:var(--tl)}.bc:nth-child(3n) .n{color:var(--rd)}
+.bc .l{font:600 .6rem "Josefin Sans";letter-spacing:.28em;text-transform:uppercase;color:var(--mu);margin-top:6px}
+.fest{display:grid;gap:22px;margin-top:34px}
+@media(min-width:800px){.fest{grid-template-columns:1.1fr 1fr;align-items:center}}
+.loan{background:#f4ead2;border:1px solid var(--ink);padding:20px 18px 14px;box-shadow:5px 5px 0 var(--ln);position:relative;background-image:repeating-linear-gradient(0deg,transparent 0 33px,rgba(36,59,94,.25) 33px 34px)}
+.loan:before{content:"";position:absolute;left:62px;top:0;bottom:0;width:1px;background:rgba(168,50,45,.5)}
+.loan h3{font:.7rem "Special Elite";letter-spacing:.3em;text-transform:uppercase;text-align:center;margin-bottom:6px;background:#f4ead2;position:relative}
+.loan .sub{font:italic 1rem "IM Fell English";text-align:center;color:var(--mu);margin-bottom:6px;background:#f4ead2;position:relative}
+.ln{height:34px;display:flex;align-items:center;gap:14px;position:relative}
+.ln .st{width:96px;font:.78rem "Special Elite";color:#4a2a7a;border:1.5px solid #4a2a7a;padding:1px 4px;text-align:center;transform:rotate(var(--r));opacity:.85;letter-spacing:.06em;margin-left:-4px}
+.ln em{font:italic 1rem "IM Fell English";color:var(--ink);padding-left:10px}
+.ln.nx .st{border-style:dashed;color:var(--mu)}
+.nxt{text-align:center}.nxt .big{font:700 clamp(2.6rem,12vw,4rem)/1 "Old Standard TT";color:var(--or)}
+.nxt p{font:italic 500 1.3rem "Cormorant Garamond";color:var(--mu)}
+/* pranchas */
+.bars{display:flex;align-items:flex-end;justify-content:center;gap:4px;height:150px;overflow-x:auto;padding:0 6px;border-bottom:10px solid #6a4a2c;box-shadow:0 4px 0 #4a321c;scrollbar-width:none;background:linear-gradient(180deg,transparent,rgba(106,74,44,.1))}
+.bar{flex:0 0 34px;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;cursor:pointer;position:relative}
+.bar i{display:block;width:100%;min-height:40px;border:1px solid #0006;border-bottom:0;position:relative;background:var(--or);transition:height 1s}
+.bar:nth-child(5n+2) i{background:var(--tl)}.bar:nth-child(5n+3) i{background:var(--rd)}.bar:nth-child(5n+4) i{background:var(--nv)}.bar:nth-child(5n) i{background:#b8893a}
+.bar i:before{content:"";position:absolute;left:0;right:0;top:12px;height:5px;border-top:1px solid #efe3c9aa;border-bottom:1px solid #efe3c9aa}
+.bar i:after{content:"";position:absolute;left:0;right:0;bottom:12px;height:5px;border-top:1px solid #efe3c9aa;border-bottom:1px solid #efe3c9aa}
+.bar.e i{background:var(--pa2);border-style:dashed;min-height:50px;height:50px!important}.bar.e i:before,.bar.e i:after{display:none}
+.bar small{position:absolute;bottom:-34px;font:.55rem "Special Elite";letter-spacing:.1em;text-transform:uppercase;color:var(--mu)}
+.bar.on i{box-shadow:0 -6px 0 var(--ink)}.bar.on small{color:var(--rd)}
+.bars+.chips{margin-top:44px}
+.chips{display:flex;justify-content:center}
+.chip{font:600 .62rem "Josefin Sans";letter-spacing:.3em;text-transform:uppercase;border:1px solid var(--ink);padding:10px 18px;background:#f4ead2}.chip.on{background:var(--ink);color:var(--pa)}
+.carw{position:relative;margin-top:16px}
+.car{counter-reset:fig;display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;padding:30px calc(50vw - min(39vw,160px)) 40px;scrollbar-width:none}.car::-webkit-scrollbar{display:none}
+.cs{counter-increment:fig;flex:0 0 min(78vw,320px);scroll-snap-align:center;margin:0;cursor:pointer;transition:transform .5s,opacity .5s;transform:scale(.9) rotate(var(--r));opacity:.6}
+.cs.act{transform:scale(1) rotate(0);opacity:1}
+.cs .pl{aspect-ratio:3/4;background:#f6edd6;padding:16px 16px 62px;position:relative;box-shadow:0 18px 34px rgba(60,40,15,.4),0 0 0 1px rgba(43,33,24,.25)}
+.cs .pl:before,.cs .pl:after{content:"";position:absolute;width:30px;height:30px;z-index:2}
+.cs .pl:before{top:16px;left:16px;background:linear-gradient(135deg,#1c1510 50%,transparent 50%)}.cs .pl:after{bottom:62px;right:16px;background:linear-gradient(315deg,#1c1510 50%,transparent 50%)}
+.cs .pl img{width:100%;height:100%;object-fit:cover;display:block;opacity:0;transition:opacity .8s;background:var(--pa2);filter:sepia(.5) contrast(1.05) saturate(.8)}.cs .pl img.ok{opacity:1}
+.cs .cp{position:absolute;left:12px;right:12px;bottom:10px;text-align:center;font:italic 1.05rem/1.2 "IM Fell English";color:var(--ink)}
+.cs .cp:before{content:"Fig. " counter(fig) " — ";font-style:normal;font:.7rem "Special Elite";color:var(--rd)}
+.cs .cp small{display:block;font:.62rem "Special Elite";letter-spacing:.14em;color:var(--mu);margin-top:2px}
+.cs .pl.em{background:transparent;border:1.5px dashed var(--ink);box-shadow:none;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:8px;padding:24px;color:var(--mu)}
+.cs .pl.em:before,.cs .pl.em:after{display:none}.cs .pl.em i{font-style:normal;font-size:2rem;color:var(--or)}.cs .pl.em b{font:700 1.2rem "Old Standard TT";color:var(--ink)}
+.cs.nx{cursor:default}
+.ca{position:absolute;top:44%;z-index:3;width:44px;height:44px;border:1px solid var(--ink);background:var(--pa);font:400 1.5rem/1 "Old Standard TT";display:none;box-shadow:3px 3px 0 var(--ln)}
+.ca.l{left:18px}.ca.r{right:18px}
+@media(min-width:760px){.ca{display:block}}
+.cc{text-align:center;font:.7rem "Special Elite";letter-spacing:.34em;color:var(--mu)}
+/* discoteca */
+.now{display:flex;align-items:center;gap:14px;border:1px solid var(--ink);padding:18px;background:#f4ead2;box-shadow:5px 5px 0 var(--ln);outline:1px solid var(--ln);outline-offset:-6px}
+.disc{width:76px;height:76px;border-radius:50%;flex:none;background:repeating-radial-gradient(circle,#1a1410 0 2px,#2e241b 3px 4px);position:relative;animation:spin 5s linear infinite;animation-play-state:paused;box-shadow:0 5px 12px #0006}
+.disc:after{content:"";position:absolute;inset:26px;border-radius:50%;background:radial-gradient(circle,#efe3c9 0 3px,var(--or) 4px)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.playing .disc{animation-play-state:running}
+.now>div:nth-child(2){min-width:0;flex:1}
+.now b{font:700 1.1rem/1.2 "Old Standard TT";display:block}.now small{font:italic 1.05rem "IM Fell English";color:var(--mu)}
+.now .ctl{display:flex;gap:5px}.now .ctl button{width:38px;height:38px;border:1px solid var(--ink);font-size:.8rem}.now .ctl .pp{background:var(--ink);color:var(--pa)}
+.srch{width:100%;margin-top:22px;background:transparent;border:0;border-bottom:1px solid var(--ink);padding:10px 2px;color:var(--ink);font:italic 1.3rem "IM Fell English";outline:0}
+.srch::placeholder{color:var(--mu)}
+.pl2{margin-top:6px}
+.row{display:flex;align-items:baseline;gap:12px;width:100%;text-align:left;padding:12px 2px}
+.row i{font:.74rem "Special Elite";font-style:normal;color:var(--rd);width:28px}
+.row span{font:700 1.05rem "Old Standard TT";white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:62%}.row:after{content:"";flex:1;order:2;border-bottom:2px dotted var(--ln);transform:translateY(-4px);min-width:10px}
+.row small{order:3;font:.62rem "Special Elite";color:var(--mu);letter-spacing:.08em}
+.row.cur span{color:var(--or);font-style:italic}.row.cur i{color:var(--or)}
+.btn{display:inline-block;border:1px solid var(--ink);font:600 .64rem "Josefin Sans";letter-spacing:.3em;text-transform:uppercase;padding:14px 22px;margin-top:22px;background:#f4ead2;box-shadow:3px 3px 0 var(--ln)}
+/* cartas */
+.envs{display:grid;gap:18px}
+@media(min-width:760px){.envs{grid-template-columns:1fr 1fr}}
+.env{display:flex;align-items:center;gap:16px;text-align:left;padding:22px 18px;background:#f6edd6;position:relative;border:11px solid transparent;border-image:repeating-linear-gradient(135deg,#c0392b 0 12px,#f6edd6 12px 24px,#2c4a8a 24px 36px,#f6edd6 36px 48px) 11;box-shadow:5px 5px 0 var(--ln)}
+.env .sl2{font:700 .9rem "Old Standard TT";width:56px;height:68px;flex:none;background:var(--tl);color:var(--pa);display:flex;align-items:center;justify-content:center;border:3px dotted var(--pa);outline:2px solid var(--tl);transform:rotate(3deg)}
+.env b{display:block;font:700 1.1rem/1.2 "Old Standard TT"}.env small{font:.62rem "Special Elite";letter-spacing:.18em;color:var(--mu)}
+.env:after{content:"PAR AVION";position:absolute;right:10px;bottom:6px;font:600 .5rem "Josefin Sans";letter-spacing:.3em;color:var(--nv);opacity:.6}
+#md{position:fixed;inset:0;z-index:120;background:rgba(30,20,10,.82);display:none;align-items:center;justify-content:center;padding:18px}#md.on{display:flex}
+#mdp{background:#f6edd6;color:var(--ink);max-width:540px;width:100%;max-height:88vh;overflow:auto;padding:42px 30px 34px 56px;position:relative;box-shadow:0 20px 50px #000a;background-image:repeating-linear-gradient(0deg,transparent 0 31px,rgba(36,59,94,.18) 31px 32px)}
+#mdp:before{content:"";position:absolute;left:38px;top:0;bottom:0;width:1px;background:rgba(168,50,45,.55)}
+#mdp .hd{font:.64rem "Special Elite";letter-spacing:.3em;color:var(--rd);margin-bottom:12px;text-transform:uppercase}
+#mdp h4{font:700 1.7rem/1.1 "Old Standard TT";margin-bottom:6px}#mdp .dt{font:.66rem "Special Elite";letter-spacing:.2em;color:var(--mu);margin-bottom:20px}
+#mdp p{margin-bottom:12px;font:500 1.32rem/1.45 "Cormorant Garamond"}
+#mdp .sg{font:italic 1.9rem "IM Fell English";color:var(--rd);margin-top:14px}
+#mdx{position:absolute;top:10px;right:10px;z-index:2;width:34px;height:34px;border:1px solid var(--ink);font-size:.9rem;background:var(--pa)}
+#lb{position:fixed;inset:0;z-index:130;background:rgba(30,20,10,.94);display:none;flex-direction:column;align-items:center;justify-content:center}#lb.on{display:flex}
+#lb img{max-width:92vw;max-height:78vh;border:10px solid #f6edd6;box-shadow:0 20px 50px #000}#lbc{margin-top:16px;color:#efe3c9;font:.7rem "Special Elite";letter-spacing:.2em}
+#lb button{position:absolute;width:46px;height:46px;border:1px solid #efe3c9;color:#efe3c9;font-size:1.3rem}#lbx{top:18px;right:18px}#lbl{left:12px;top:46%}#lbr{right:12px;top:46%}
+.end{text-align:center;padding:100px 24px 40px}
+.end .big{font:700 clamp(2rem,9vw,3.6rem)/1.1 "Old Standard TT"}.end .big em{display:block;font:italic 400 .8em "IM Fell English";color:var(--or)}
+.end p{font:italic 500 1.3rem "Cormorant Garamond";color:var(--mu);margin-top:12px}
+#post{margin-top:22px;border:1px solid var(--ink);font:600 .64rem "Josefin Sans";letter-spacing:.3em;padding:14px 22px;text-transform:uppercase;background:#f4ead2;box-shadow:3px 3px 0 var(--ln)}
+#postmsg{max-width:400px;margin:20px auto 0;font:italic 1.45rem/1.4 "IM Fell English";color:var(--ink);opacity:0;max-height:0;overflow:hidden;transition:opacity 1.2s,max-height 1.2s}
+#postmsg.on{opacity:1;max-height:300px}
+.colo{margin-top:46px;font:.62rem/1.9 "Special Elite";letter-spacing:.2em;color:var(--mu);text-transform:uppercase}
+#mini{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:60;display:flex;align-items:center;gap:8px;background:var(--ink);color:var(--pa);padding:7px 8px 7px 18px;width:min(88vw,430px);box-shadow:4px 4px 0 var(--or)}
+#mini .t2{flex:1;font:.7rem "Special Elite";letter-spacing:.1em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#mini button{width:36px;height:36px;border:1px solid rgba(239,227,201,.4)}#mini .pp{background:var(--pa);color:var(--ink)}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s,transform .9s}.rv.in{opacity:1;transform:none}
+.spk{position:fixed;pointer-events:none;z-index:410;color:var(--or);font-size:13px;animation:spk 1s forwards}
+@keyframes spk{to{opacity:0;transform:translateY(22px) scale(.3) rotate(90deg)}}
+</style></head><body class="lock">
+
+<div id="in">
+ <div class="bk">
+  <div class="pg1"><small>ESTE LIVRO PERTENCE A</small><div class="ex">Karla Mariana</div><small>&amp; AO SEU VITINHO</small></div>
+  <div class="cov">
+   <div class="bd"><div class="rm"><span>Romances</span><span>N.º 2</span></div><div class="lg">K&amp;V</div></div>
+   <div class="md"><h1>A Gente<em>Continua</em></h1><p>Capítulo II</p></div>
+   <div class="bd b"><b>Karlinha &amp; Vitinho</b><span>uma história em andamento</span></div>
+  </div>
+ </div>
+ <div id="hint">toque para abrir o livro</div>
+ <button class="tap" id="go" aria-label="abrir"></button>
+</div>
+
+<nav id="nav"><a href="#topo" data-s="topo">Capa</a><a href="#historia" data-s="historia">Índice</a><a href="#numeros" data-s="numeros">Colofão</a><a href="#fotos" data-s="fotos">Pranchas</a><a href="#musicas" data-s="musicas">Discoteca</a><a href="#cartas" data-s="cartas">Cartas</a></nav>
+
+<main>
+<header class="hero" id="topo">
+ <div class="exl"><div class="t">EX LIBRIS</div><div class="oval"><div id="harch">sua foto aqui</div></div><div class="nm">Karla Mariana</div><div class="nm2">&amp; Vitinho</div></div>
+ <h1>A Gente<em>Continua</em></h1>
+ <h2>Capítulo II de uma história que a gente escreve todo dia</h2>
+ <div class="cnt"><div><b id="cd">0</b><small>dias</small></div><div><b id="ch">0</b><small>horas</small></div><div><b id="cm">0</b><small>min</small></div><div><b id="cs">0</b><small>seg</small></div></div>
+ <div class="since">lendo juntos desde 25 de janeiro de 2026</div>
+</header>
+
+<section id="historia" class="sec"><div class="wrap">
+ <div class="sh rv"><div class="cp1">Índice</div><h2>Sumário <em>da obra</em></h2><div class="fl">❦</div><p>Cada mês é um capítulo. Toque num para ver as pranchas dele.</p></div>
+ <div class="toc rv" id="eps"></div>
+ <div class="mrq rv" id="mrq"></div>
+</div></section>
+
+<section id="numeros" class="sec"><div class="wrap">
+ <div class="sh rv"><div class="cp1">Colofão</div><h2>Dados <em>da edição</em></h2><div class="fl">❦</div></div>
+ <div class="bento rv" id="bento"></div>
+ <div class="fest rv">
+  <div class="loan"><h3>Cartão de empréstimo</h3><div class="sub">dias de festa carimbados</div><div id="loan"></div></div>
+  <div class="nxt"><p>próximo carimbo</p><div class="big" id="nxd">—</div><p id="nxt"></p></div>
+ </div>
+</div></section>
+
+<section id="fotos" class="sec"><div class="wrap">
+ <div class="sh rv"><div class="cp1">Ilustrações</div><h2>Nossas <em>pranchas</em></h2><div class="fl">❦</div><p>Cada livro da estante é um mês. Toque num para filtrar.</p></div>
+ <div class="bars rv" id="bars"></div>
+ <div class="chips"><button class="chip on" id="all">Todas</button></div>
+</div>
+<div class="carw"><button class="ca l" id="cal">‹</button><div class="car" id="car"></div><button class="ca r" id="car_r">›</button></div>
+<div class="cc" id="cc"></div></section>
+
+<section id="musicas" class="sec"><div class="wrap">
+ <div class="sh rv"><div class="cp1">Discoteca</div><h2>Trilha <em>sonora</em></h2><div class="fl">❦</div></div>
+ <div class="now rv" id="now"><div class="disc"></div><div><b id="nt">Escolha uma</b><small id="ns">toque para ouvir</small></div><div class="ctl"><button id="pv">⏮</button><button class="pp" id="pp">▶</button><button id="nx">⏭</button></div></div>
+ <input class="srch" id="srch" placeholder="buscar na discoteca…">
+ <div class="pl2" id="pl2"></div>
+ <div style="text-align:center"><button class="btn" id="shuf">Aleatório</button></div>
+</div></section>
+
+<section id="cartas" class="sec"><div class="wrap">
+ <div class="sh rv"><div class="cp1">Correspondência</div><h2>Cartas <em>lacradas</em></h2><div class="fl">❦</div></div>
+ <div class="envs" id="envs"></div>
+</div></section>
+
+<section class="end"><div class="fl" style="font-size:1.3rem">❦ ❦ ❦</div><div class="big rv">Fim do<em>Capítulo II</em></div><p class="rv">O Capítulo III já está sendo escrito.</p><button id="post">Posfácio</button><div id="postmsg">Este livro não tem última página. Ainda bem.</div><div class="colo">composto em dezembro de 2026<br>impresso com amor, no coração do Vitinho</div></section>
+</main>
+
+<div id="mini"><div class="t2" id="mt">♪ —</div><button id="mpv">⏮</button><button class="pp" id="mpp">▶</button><button id="mnx">⏭</button></div>
+<div id="md"><div id="mdp"></div></div>
+<div id="lb"><img id="lbi" alt=""><div id="lbc"></div><button id="lbx">✕</button><button id="lbl">‹</button><button id="lbr">›</button></div>
+<audio id="au" preload="auto" playsinline></audio>
+
+<script>
+var START=new Date(2026,0,25,0,0,0);
+var DEDICATORIA="Para a Karla.<br>Com todo o meu amor.";
+var ASSINATURA="Vitinho";
+var EPIGRAFES={          /* frase de abertura de cada capítulo (opcional): "ano-mês":"frase" */
+ "2026-11":"O mês do primeiro aniversário e dos dez meses de namoro."
+};
+var PHOTOS=[
+ {f:"img/foto47.jpeg",d:"2026-11-15",c:"nós dois"},
+ {f:"img/foto48.jpeg",d:"2026-11-15",c:""},
+ {f:"img/foto49.jpeg",d:"2026-11-15",c:""},
+ {f:"img/foto50.jpeg",d:"2026-11-15",c:""},
+ {f:"img/foto51.jpeg",d:"2026-11-15",c:""},
+ {f:"img/foto52.jpeg",d:"2026-11-15",c:""},
+ {f:"img/foto53.jpeg",d:"2026-11-15",c:""},
+ {f:"img/foto54.jpeg",d:"2026-11-15",c:""}
+ /* ↓ fotos novas aqui */
+];
+var SONGS=[
+ {f:"midia/Music1.mp3",n:"Raboni",d:"2026-12-15"},
+ 
+ /* ↓ músicas novas aqui */
+];
+var LETTERS=[
+ {d:"2026-11-25",t:"Carta de 10 meses",p:[
+  "Karla,",
+  "Fiz as contas, porque é o que eu sei fazer quando não sei o que dizer.",
+  "De 25 de janeiro até hoje são 304 dias. Dá 7.296 horas. Não achei nenhuma em que eu me arrependesse de ter dado atenção àquela curtida.",
+  "A gente tem dois dias de festa por mês, o 15 e o 25. Para quem achava que dia útil era o máximo que a vida oferecia, eu tô muito bem de feriado.",
+  "Toda vez que eu somo você, dá mais do que eu tinha previsto. Então vou parar de calcular e só te dizer: feliz 10 meses. Te amo."],s:"Vitinho"}
+ /* ↓ cartas novas aqui */
+];
+
+var MN=["Janeiro","Fevereiro","Março","Abril","Maio","Junho","Julho","Agosto","Setembro","Outubro","Novembro","Dezembro"];
+var MET=new Date(2025,10,15);
+function $(i){return document.getElementById(i)}
+function p2(n){return n<10?"0"+n:""+n}
+function fdate(d){var a=d.split("-");return a[2]+"/"+a[1]+"/"+a[0]}
+function by(a){return a.slice().sort(function(x,y){return x.d<y.d?-1:x.d>y.d?1:0})}
+var lists={},queue=[],qi=0,playing=false,au=$("au");
+var NOW=new Date();
+var days=Math.floor((NOW-START)/864e5),hours=days*24;
+var metDays=Math.floor((NOW-MET)/864e5);
+function festas(){var n=0,d=new Date(START);while(d<=NOW){var x=d.getDate();if(x===15||x===25)n++;d.setDate(d.getDate()+1)}return n}
+function nextFesta(){var d=new Date(NOW.getFullYear(),NOW.getMonth(),NOW.getDate()+1);for(var i=0;i<40;i++){var x=d.getDate();if(x===15||x===25)return{d:new Date(d),n:Math.round((d-new Date(NOW.getFullYear(),NOW.getMonth(),NOW.getDate()))/864e5)};d.setDate(d.getDate()+1)}return null}
+var monthsT=(NOW.getFullYear()-START.getFullYear())*12+NOW.getMonth()-START.getMonth()-(NOW.getDate()<START.getDate()?1:0);
+var cntM={},topK="",topN=0;PHOTOS.forEach(function(p){var k=p.d.slice(0,7);cntM[k]=(cntM[k]||0)+1;if(cntM[k]>topN){topN=cntM[k];topK=k}});
+var nF=festas(),nxF=nextFesta();
+function cu(el,to,dur){if(!el)return;var t0=null;function f(t){if(!t0)t0=t;var k=Math.min(1,(t-t0)/(dur||1400));k=1-Math.pow(1-k,3);el.textContent=Math.round(to*k).toLocaleString("pt-BR");if(k<1)requestAnimationFrame(f)}requestAnimationFrame(f)}
+function topName(){var k=topK||"";return k?MN[+k.slice(5)-1]:"—"}
+
+/* ---------- site ---------- */
+(function(){var h="";function b(c,n,l,w){return "<div class='bc "+c+(w?" w":"")+"'><div class='n' data-cu='"+n+"'>0</div><div class='l'>"+l+"</div></div>"}
+ h=b("b1",days,"dias de namoro",1)+b("b2",hours,"horas juntos")+b("b3",nF,"dias de festa")+b("b4",PHOTOS.length,"fotos guardadas")+b("b5",SONGS.length,"músicas nossas")+b("b1",metDays,"dias desde que nos conhecemos",1);
+ $("bento").innerHTML=h})();
+function tickC(){var ms=new Date()-START,s=Math.floor(ms/1000);$("cd").textContent=Math.floor(s/86400);$("ch").textContent=Math.floor(s%86400/3600);$("cm").textContent=Math.floor(s%3600/60);$("cs").textContent=s%60}
+tickC();setInterval(tickC,1000);
+/* bars + carousel */
+var allPh=PHOTOS.map(function(p,i){return p}).sort(function(a,b){return a.d<b.d?-1:a.d>b.d?1:0});lists.pa=allPh;var fil="all",fl=[];
+(function(){var h="",y=2025,m=10;var ks=[];for(var q in cntM)ks.push(q);ks.sort();if(ks.length){y=+ks[0].slice(0,4);m=+ks[0].slice(5)-1}var end=NOW.getFullYear()*12+NOW.getMonth()+2,mx=1,k;for(k in cntM)if(cntM[k]>mx)mx=cntM[k];
+ while(y*12+m<end){k=y+"-"+p2(m+1);var c=cntM[k]||0;h+="<div class='bar"+(c?"":" e")+"' data-k='"+k+"'><i style='height:"+(c?Math.max(14,c/mx*100):6)+"%'></i><small>"+MN[m].slice(0,3)+"</small></div>";m++;if(m>11){m=0;y++}}
+ $("bars").innerHTML=h})();
+function buildCar(){var h="";fl=allPh.filter(function(p){return fil==="all"||p.d.slice(0,7)===fil});lists.pf=fl;
+ fl.forEach(function(p,i){var r=(i%2?1:-1)*(1+(i%3));h+="<figure class='cs' style='--r:"+r+"deg' data-ph='pf|"+i+"'><div class='pl'><img data-src='"+p.f+"' alt=''><div class='cp'>"+(p.c||"")+"<small>"+fdate(p.d)+"</small></div></div></figure>"});
+ h+="<figure class='cs nx' style='--r:0deg'><div class='pl em'><i>✦</i><b>Próximo mês</b><span>as fotos novas entram aqui</span></div></figure>";
+ var car=$("car");car.innerHTML=h;lazy(car);car.scrollLeft=0;cupd()}
+function cupd(){var car=$("car"),cs=car.children,mid=car.scrollLeft+car.clientWidth/2,best=0,bd=1e9;for(var i=0;i<cs.length;i++){var d=Math.abs(cs[i].offsetLeft+cs[i].offsetWidth/2-mid);if(d<bd){bd=d;best=i}cs[i].className=cs[i].className.replace(" act","")}if(cs[best])cs[best].className+=" act";$("cc").textContent=fl.length?(Math.min(best+1,fl.length)+" / "+fl.length):"Em breve…"}
+var io=("IntersectionObserver" in window)?new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var m=e.target;io.unobserve(m);m.onload=function(){m.className="ok"};m.src=m.getAttribute("data-src")})},{rootMargin:"500px"}):null;
+function lazy(root){var im=root.querySelectorAll("img[data-src]");for(var i=0;i<im.length;i++){var m=im[i];if(io)io.observe(m);else{m.onload=function(){this.className="ok"};m.src=m.getAttribute("data-src")}}}
+$("bars").addEventListener("click",function(e){var t=e.target;while(t&&t!==this&&!t.getAttribute("data-k"))t=t.parentNode;if(!t||t===this)return;fil=t.getAttribute("data-k");var b=$("bars").children;for(var i=0;i<b.length;i++)b[i].className=b[i].className.replace(" on","")+(b[i]===t?" on":"");$("all").className="chip";buildCar()});
+$("all").onclick=function(){fil="all";var b=$("bars").children;for(var i=0;i<b.length;i++)b[i].className=b[i].className.replace(" on","");$("all").className="chip on";buildCar()};
+$("car").addEventListener("scroll",function(){if(!cupd.t)cupd.t=setTimeout(function(){cupd.t=0;cupd()},60)},{passive:true});
+function step(d){var car=$("car"),w=car.children[0]?car.children[0].offsetWidth+18:300;car.scrollBy?car.scrollBy({left:d*w,behavior:"smooth"}):(car.scrollLeft+=d*w)}
+$("cal").onclick=function(){step(-1)};$("car_r").onclick=function(){step(1)};buildCar();
+/* lightbox */
+var lbL=[],lbI=0;function lbShow(){var p=lbL[lbI];$("lbi").src=p.f;$("lbc").textContent=(p.c?p.c+" · ":"")+fdate(p.d)+"  ("+(lbI+1)+"/"+lbL.length+")"}
+function lbStep(d){lbI=(lbI+d+lbL.length)%lbL.length;lbShow()}
+$("lbx").onclick=function(){$("lb").className=""};$("lbl").onclick=function(){lbStep(-1)};$("lbr").onclick=function(){lbStep(1)};
+var tx=0;$("lb").addEventListener("touchstart",function(e){tx=e.touches[0].clientX},{passive:true});$("lb").addEventListener("touchend",function(e){var dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>55)lbStep(dx<0?1:-1)},{passive:true});
+/* cartas */
+var ls=by(LETTERS).reverse();
+(function(){var h="";ls.forEach(function(L,i){h+="<button class='env rv' data-l='"+i+"'><div class='sl2'>K&amp;V</div><div><b>"+L.t+"</b><small>"+fdate(L.d)+"</small></div></button>"});if(!ls.length)h="<p class='lead'>Em breve…</p>";$("envs").innerHTML=h})();
+function openLetter(i){var L=ls[i],h="<h4>"+L.t+"</h4><div class='dt'>"+fdate(L.d)+"</div>";L.p.forEach(function(t){h+="<p>"+t+"</p>"});$("mdp").innerHTML="<button id='mdx' onclick=\"$('md').className=''\">✕</button>"+h+"<div class='sg'>"+(L.s||"")+"</div>";$("md").className="on";$("mdp").scrollTop=0;burst(14)}
+$("md").addEventListener("click",function(e){if(e.target===this)this.className=""});
+/* player */
+var allSg=SONGS.slice().reverse();lists.sg=allSg;
+function rl(f){var h="";allSg.forEach(function(s,i){if(f&&s.n.toLowerCase().indexOf(f)<0)return;h+="<button class='row"+(queue[qi]===s?" cur":"")+"' data-q='sg|"+i+"'><i>"+p2(i+1)+"</i><span>"+s.n+"</span><small>"+fdate(s.d)+"</small></button>"});$("pl2").innerHTML=h||"<p class='lead' style='padding:14px 0'>Nada encontrado.</p>"}
+rl("");$("srch").oninput=function(){rl(this.value.toLowerCase().trim())};
+function play(list,i){if(!list||!list.length)return;queue=list;qi=i;var b=queue[qi].f.replace(/\.[A-Za-z0-9]+$/,"");queue[qi]._c=[queue[qi].f,b+".MP3",b+".Mp3",b+".m4a",b+".M4A",b+".wav",b+".ogg",b+".aac",b+".mp3.mp3",b+".mpeg"];queue[qi]._i=0;au.src=encodeURI(queue[qi]._c[0]);au.load();var p=au.play();if(p&&p.catch)p.catch(function(e){if(e&&e.name==="NotAllowedError")$("ns").textContent="toque no play para ouvir"});ui()}
+function shuf(){var a=SONGS.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}play(a,0)}
+function tg(){if(!au.src){shuf();return}if(au.paused)au.play();else au.pause()}
+function nxt(){if(queue.length)play(queue,(qi+1)%queue.length)}
+function prv(){if(!queue.length)return;if(au.currentTime>4)au.currentTime=0;else play(queue,(qi-1+queue.length)%queue.length)}
+function ui(){var s=queue[qi];$("nt").textContent=s?s.n:"Escolha uma";$("ns").textContent=s?(playing?"tocando agora":"pausada"):"toque para ouvir";$("mt").textContent="♪ "+(s?s.n:"—");$("pp").textContent=$("mpp").textContent=playing?"❚❚":"▶";$("now").className="now rv in"+(playing?" playing":"");var v=$("pl2").querySelectorAll(".row");for(var i=0;i<v.length;i++){var k=+v[i].getAttribute("data-q").split("|")[1];v[i].className="row"+(allSg[k]===s?" cur":"")}
+ if("mediaSession" in navigator&&s){try{navigator.mediaSession.metadata=new MediaMetadata({title:s.n,artist:"Karlinha & Vitinho"});navigator.mediaSession.setActionHandler("nexttrack",nxt);navigator.mediaSession.setActionHandler("previoustrack",prv)}catch(e){}}}
+au.onplay=function(){playing=true;ui()};au.onpause=function(){playing=false;ui()};au.onended=nxt;au.onerror=function(){var s=queue[qi];if(s&&s._c&&s._i<s._c.length-1){s._i++;au.src=encodeURI(s._c[s._i]);au.load();var pp=au.play();if(pp&&pp.catch)pp.catch(function(){});return}if(queue.length>1){nxt();return}$("ns").textContent="arquivo não encontrado: "+(s?s.f:"");$("mt").textContent="♪ arquivo não encontrado"};
+$("pp").onclick=$("mpp").onclick=tg;$("nx").onclick=$("mnx").onclick=nxt;$("pv").onclick=$("mpv").onclick=prv;$("shuf").onclick=shuf;
+/* cliques delegados */
+document.addEventListener("click",function(e){var t=e.target;while(t&&t!==document&&!(t.getAttribute&&(t.getAttribute("data-q")||t.getAttribute("data-ph")||t.getAttribute("data-l"))))t=t.parentNode;if(!t||t===document)return;
+ var q=t.getAttribute("data-q");if(q){var a=q.split("|");play(lists[a[0]],+a[1]);return}
+ var p=t.getAttribute("data-ph");if(p){var b=p.split("|");lbL=lists[b[0]];lbI=+b[1];lbShow();$("lb").className="on";return}
+ var l=t.getAttribute("data-l");if(l!==null)openLetter(+l)});
+/* burst + reveal + nav */
+function burst(n){var em=["💖","✨","💜","🌸","🧡"];for(var i=0;i<n;i++){var s=document.createElement("div");s.textContent=em[i%5];s.style.cssText="position:fixed;z-index:200;pointer-events:none;font-size:"+(18+Math.random()*20)+"px;left:"+(Math.random()*100)+"vw;bottom:-30px;transition:transform "+(2+Math.random()*2)+"s ease-out,opacity 3s;opacity:1";document.body.appendChild(s);(function(s){setTimeout(function(){s.style.transform="translateY(-"+(60+Math.random()*50)+"vh)";s.style.opacity="0"},30);setTimeout(function(){s.remove()},4200)})(s)}}
+var rvs=document.querySelectorAll(".rv");var io2=("IntersectionObserver" in window)?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.className+=" in";io2.unobserve(e.target);var c=e.target.querySelectorAll("[data-cu]");for(var j=0;j<c.length;j++)cu(c[j],+c[j].getAttribute("data-cu"),1600)}})},{threshold:.15}):null;
+for(var i=0;i<rvs.length;i++){if(io2)io2.observe(rvs[i]);else rvs[i].className+=" in"}
+window.addEventListener("scroll",function(){var ids=["topo","historia","numeros","fotos","musicas","cartas"],cur2="topo";ids.forEach(function(id){if($(id).getBoundingClientRect().top<innerHeight*.4)cur2=id});var a=$("nav").children;for(var i=0;i<a.length;i++)a[i].className=a[i].getAttribute("data-s")===cur2?"on":""},{passive:true});
+
+(function(){var ph=PHOTOS.slice().sort(function(a,b){return a.d<b.d?1:-1});if(!ph.length)return;var t=[$("harch"),$("cov")];
+ t.forEach(function(box,bi){if(!box)return;box.innerHTML="";var imgs=[0,1].map(function(){var im=document.createElement("img");im.alt="";im.style.opacity=0;box.appendChild(im);return im});var k=0,f=0;
+  function nx(){var im=imgs[f];im.onload=function(){im.style.opacity=1;imgs[1-f].style.opacity=0;f=1-f};im.src=ph[k%ph.length].f;k++}
+  nx();if(ph.length>1)setInterval(nx,3800+bi*600)})})();
+
+(function(){var lt=0;function sp(x,y){var n=Date.now();if(n-lt<70)return;lt=n;var e=document.createElement("div");e.className="spk";e.textContent="✦";e.style.left=x+"px";e.style.top=y+"px";document.body.appendChild(e);setTimeout(function(){e.remove()},1000)}
+ document.addEventListener("pointermove",function(e){sp(e.clientX,e.clientY)});document.addEventListener("touchmove",function(e){var t=e.touches[0];sp(t.clientX,t.clientY)},{passive:true})})();
+
+/* ---------- abrir o livro ---------- */
+$("go").onclick=function(){$("in").className="op";if(!au.src)shuf();setTimeout(function(){document.body.className=""},1400);setTimeout(function(){$("in").className="off";burst(14)},2600)};
+/* ---------- índice ---------- */
+function rom(n){var r=[["X",10],["IX",9],["V",5],["IV",4],["I",1]],o="";r.forEach(function(x){while(n>=x[1]){o+=x[0];n-=x[1]}});return o}
+(function(){var by={},h="",y=2025,m=10,n=1,end=NOW.getFullYear()*12+NOW.getMonth();
+ PHOTOS.forEach(function(p){var k=p.d.slice(0,7);(by[k]=by[k]||[]).push(p)});
+ while(y*12+m<=end){var k=y+"-"+p2(m+1),c=(by[k]||[]).length;
+  h+="<button class='tr' data-ep='"+k+"'><span class='tn'>Capítulo "+rom(n)+"</span><span class='tt'>"+MN[m]+" de "+y+"</span><span class='dd'></span><span class='tp'>"+(c?c+(c>1?" pranchas":" prancha"):"em branco")+"</span></button>";
+  n++;m++;if(m>11){m=0;y++}}
+ h+="<div class='tr fu'><span class='tn'>Capítulo "+rom(n)+"</span><span class='tt'>a ser escrito</span><span class='dd'></span><span class='tp'>em breve</span></div>";
+ $("eps").innerHTML=h;
+ $("eps").addEventListener("click",function(e){var t=e.target;while(t&&t!==this&&!t.getAttribute("data-ep"))t=t.parentNode;if(!t||t===this)return;var k=t.getAttribute("data-ep"),b=document.querySelector("#bars [data-k='"+k+"']");if(b)b.click();else $("all").click();$("fotos").scrollIntoView()});
+ var M=[["15 · NOV · 2025","Prólogo","A gente se conheceu."],["25 · JAN · 2026","Primeiro capítulo","Começamos a namorar."],["15 e 25 · TODO MÊS","Dias de festa","Duas comemorações por mês, todo mês."]],g="";
+ M.forEach(function(x){g+="<div class='mq'><div class='d'>"+x[0]+"</div><b>"+x[1]+"</b><p>"+x[2]+"</p></div>"});$("mrq").innerHTML=g})();
+/* ---------- cartão de empréstimo ---------- */
+(function(){var L=[],d=new Date(START);var lim=new Date(NOW.getFullYear(),NOW.getMonth(),NOW.getDate());
+ while(d<=lim){var x=d.getDate();if(x===15||x===25)L.push(new Date(d));d.setDate(d.getDate()+1)}
+ L=L.slice(-8);var h="",M3=["JAN","FEV","MAR","ABR","MAI","JUN","JUL","AGO","SET","OUT","NOV","DEZ"];
+ L.forEach(function(x,i){h+="<div class='ln'><span class='st' style='--r:"+((i%3-1)*2.2)+"deg'>"+p2(x.getDate())+" "+M3[x.getMonth()]+" "+x.getFullYear()+"</span><em>Karla &amp; Vitinho</em></div>"});
+ if(nxF)h+="<div class='ln nx'><span class='st'>"+p2(nxF.d.getDate())+" "+M3[nxF.d.getMonth()]+" "+nxF.d.getFullYear()+"</span><em>próximo carimbo</em></div>";
+ $("loan").innerHTML=h;var td=NOW.getDate();
+ if(td===15||td===25){$("nxd").textContent="HOJE";$("nxt").textContent="é dia de festa!"}
+ else if(nxF){$("nxd").textContent=nxF.n===1?"amanhã":nxF.n+" dias";$("nxt").textContent="dia "+nxF.d.getDate()+" de "+MN[nxF.d.getMonth()].toLowerCase()}})();
+/* ---------- carta ---------- */
+openLetter=function(i){var L=ls[i],h="<div class='hd'>carta nº "+p2(ls.length-i)+"</div><h4>"+L.t+"</h4><div class='dt'>"+fdate(L.d)+"</div>";
+ L.p.forEach(function(t){h+="<p>"+t+"</p>"});
+ $("mdp").innerHTML="<button id='mdx' onclick=\"$('md').className=''\">✕</button>"+h+"<div class='sg'>"+(L.s||"")+"</div>";$("md").className="on";$("mdp").scrollTop=0;burst(8)};
+$("post").onclick=function(){$("postmsg").className="on";this.style.display="none";burst(18)};
+</script></body></html>
