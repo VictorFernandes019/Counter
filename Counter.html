@@ -194,7 +194,13 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 @keyframes spk{to{opacity:0;transform:translateY(22px) scale(.3) rotate(90deg)}}
 @media(max-width:420px){.wrap{padding:0 18px}.sec{padding-top:80px}.tr .tn{min-width:64px;font-size:.56rem;letter-spacing:.12em}.tr .tt{font-size:1.02rem}.tr .tp{font-size:.68rem}.ln .st{width:88px;font-size:.72rem}.cnt div{padding:10px 9px;min-width:60px}.env{padding:18px 12px}#mdp{padding:40px 20px 28px 44px}#mdp:before{left:30px}#nav a{padding:11px 11px;letter-spacing:.16em}}
 @media(max-width:340px){.cnt b{font-size:1.2rem}.hero h1{font-size:2.2rem}}
-@media(hover:none){.spk{display:none}}
+@media(hover:none){.spk{display:none}
+body:after{background-image:radial-gradient(ellipse at center,transparent 60%,rgba(90,60,20,.2));mix-blend-mode:normal;opacity:1}
+body:before{opacity:.35}
+.cs .pl img,.oval img{filter:none}
+img{image-rendering:auto;-webkit-transform:translateZ(0)}
+.cs{transition:transform .35s,opacity .35s}}
+@media(max-width:600px){body{font-size:1.05rem}.sh h2{font-size:clamp(1.8rem,8vw,2.4rem)}.hero h1{font-size:clamp(2.3rem,13vw,3.4rem)}.bc .n{font-size:clamp(1.9rem,9vw,2.6rem)}.cs{flex-basis:76vw}}
 #mdp,#lb,.car,.bars,#nav{-webkit-overflow-scrolling:touch}
 </style></head><body class="lock">
 
