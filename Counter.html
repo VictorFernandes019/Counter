@@ -83,7 +83,8 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 .tr:active .tt{color:var(--or)}
 .tr.fu{opacity:.55;cursor:default}
 .mrq{display:grid;gap:14px;margin-top:34px}
-@media(min-width:760px){.mrq{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:760px){.mrq{grid-template-columns:repeat(3,1fr)}}
+.lk{display:inline-block;margin-top:16px;border:1px solid var(--ink);font:600 .62rem "Josefin Sans";letter-spacing:.26em;text-transform:uppercase;padding:12px 18px;background:#f4ead2;box-shadow:3px 3px 0 var(--ln);color:var(--ink);text-decoration:none}
 .mq{border:1px solid var(--ink);background:#f4ead2;padding:20px 18px;position:relative;outline:1px solid var(--ln);outline-offset:-6px;box-shadow:4px 4px 0 var(--ln)}
 .mq .d{font:.62rem "Special Elite";letter-spacing:.2em;color:var(--rd);text-transform:uppercase}.mq b{display:block;font:700 1.25rem "Old Standard TT";margin:5px 0 2px}.mq p{font:italic 500 1.15rem "Cormorant Garamond";color:var(--mu)}
 /* colofão */
@@ -209,11 +210,11 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
  <h1>A Gente<em>Continua</em></h1>
  <h2>Capítulo II de uma história que a gente escreve todo dia</h2>
  <div class="cnt"><div><b id="cd">0</b><small>dias</small></div><div><b id="ch">0</b><small>horas</small></div><div><b id="cm">0</b><small>min</small></div><div><b id="cs">0</b><small>seg</small></div></div>
- <div class="since">lendo juntos desde 25 de janeiro de 2026</div>
+ <div class="since">Capítulo II em andamento desde 15 de novembro de 2026</div><a class="lk" href="https://victorfernandes019.github.io/Contador/counter.html">↩ Reler o Capítulo I</a>
 </header>
 
 <section id="historia" class="sec"><div class="wrap">
- <div class="sh rv"><div class="cp1">Índice</div><h2>Sumário <em>da obra</em></h2><div class="fl">❦</div><p>Cada mês é um capítulo. Toque num para ver as pranchas dele.</p></div>
+ <div class="sh rv"><div class="cp1">Índice</div><h2>Sumário <em>do Capítulo II</em></h2><div class="fl">❦</div><p>Cada mês do Capítulo II tem suas pranchas. Toque num para ver.</p></div>
  <div class="toc rv" id="eps"></div>
  <div class="mrq rv" id="mrq"></div>
 </div></section>
@@ -222,7 +223,7 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
  <div class="sh rv"><div class="cp1">Colofão</div><h2>Dados <em>da edição</em></h2><div class="fl">❦</div></div>
  <div class="bento rv" id="bento"></div>
  <div class="fest rv">
-  <div class="loan"><h3>Cartão de empréstimo</h3><div class="sub">dias de festa carimbados</div><div id="loan"></div></div>
+  <div class="loan"><h3>Cartão de empréstimo</h3><div class="sub">Capítulo II · dias de festa carimbados</div><div id="loan"></div></div>
   <div class="nxt"><p>próximo carimbo</p><div class="big" id="nxd">—</div><p id="nxt"></p></div>
  </div>
 </div></section>
@@ -248,7 +249,7 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
  <div class="envs" id="envs"></div>
 </div></section>
 
-<section class="end"><div class="fl" style="font-size:1.3rem">❦ ❦ ❦</div><div class="big rv">Fim do<em>Capítulo II</em></div><p class="rv">O Capítulo III já está sendo escrito.</p><button id="post">Posfácio</button><div id="postmsg">Este livro não tem última página. Ainda bem.</div><div class="colo">composto em dezembro de 2026<br>impresso com amor, no coração do Vitinho</div></section>
+<section class="end"><div class="fl" style="font-size:1.3rem">❦ ❦ ❦</div><div class="big rv">Fim do<em>Capítulo II</em></div><p class="rv">O Capítulo III começa em 15 de novembro de 2027.</p><a class="lk" href="https://victorfernandes019.github.io/Contador/counter.html">↩ Reler o Capítulo I</a><br><button id="post">Posfácio</button><div id="postmsg">Este livro não tem última página. Ainda bem.</div><div class="colo">composto em dezembro de 2026<br>impresso com amor, no coração do Vitinho</div></section>
 </main>
 
 <div id="mini"><div class="t2" id="mt">♪ —</div><button id="mpv">⏮</button><button class="pp" id="mpp">▶</button><button id="mnx">⏭</button></div>
@@ -273,7 +274,9 @@ var PHOTOS=[
  {f:"img/foto53.jpeg",d:"2026-11-15",c:""},
  {f:"img/foto54.jpeg",d:"2026-11-15",c:""},
   {f:"img/foto55.jpeg",d:"2026-12-15",c:""},
-   {f:"img/foto56.jpeg",d:"2026-12-15",c:""}
+   {f:"img/foto56.jpeg",d:"2026-12-15",c:""},
+   {f:"img/foto57.jpeg",d:"2026-12-15",c:""},
+   {f:"img/foto58.jpeg",d:"2026-12-15",c:""}
  /* ↓ fotos novas aqui */
 ];
 var SONGS=[
@@ -282,17 +285,18 @@ var SONGS=[
  /* ↓ músicas novas aqui */
 ];
 var LETTERS=[
- {d:"2026-12-15",t:"1 ano e 1 mês desde que te conheci",p:[
+ {d:"2026-12-15",t:"Carta de 1 ano e 1 mês",p:[
   "Minha princesa,",
   "15 de novembro sempre vai ter um lugar especial no meu coração, afinal, foi nesse dia que a vida me apresentou você. E olha só onde chegamos… 1 ano e 1 mês desde aquele primeiro encontro. Quem diria que aquele dia seria o começo de uma história que hoje significa tanto para mim?",
   "É bonito perceber que, entre tantas pessoas e tantos caminhos, Deus permitiu que nossas histórias se cruzassem. Hoje, quando olho para você, não vejo apenas a menina que conheci naquele dia, mas a mulher com quem desejo viver tantos outros capítulos.",
   "Que a gente nunca perca a vontade de descobrir um ao outro, de colecionar nossas pequenas histórias e de encontrar motivos para agradecer por termos nos encontrado. Ainda temos tantos dias 15 para viver, tantos sonhos para entregar nas mãos de Deus e uma vida inteira para escrever.",
   "Se eu pudesse voltar naquele dia, escolheria conhecer você outra vez, sem mudar absolutamente nada.",
   "Te amo, minha Pitanguinha! Que venham muitos outros capítulos da nossa história. ❤️"],s:"Vitinho"}
-
+ /* ↓ cartas novas aqui */
 ];
+
 var MN=["Janeiro","Fevereiro","Março","Abril","Maio","Junho","Julho","Agosto","Setembro","Outubro","Novembro","Dezembro"];
-var MET=new Date(2025,10,15);
+var MET=new Date(2025,10,15);var CH2=new Date(2026,10,15,0,0,0);var CH1URL="https://victorfernandes019.github.io/Contador/counter.html";
 function $(i){return document.getElementById(i)}
 function p2(n){return n<10?"0"+n:""+n}
 function fdate(d){var a=d.split("-");return a[2]+"/"+a[1]+"/"+a[0]}
@@ -313,7 +317,7 @@ function topName(){var k=topK||"";return k?MN[+k.slice(5)-1]:"—"}
 (function(){var h="";function b(c,n,l,w){return "<div class='bc "+c+(w?" w":"")+"'><div class='n' data-cu='"+n+"'>0</div><div class='l'>"+l+"</div></div>"}
  h=b("b1",days,"dias de namoro",1)+b("b2",hours,"horas juntos")+b("b3",nF,"dias de festa")+b("b4",PHOTOS.length,"fotos guardadas")+b("b5",SONGS.length,"músicas nossas")+b("b1",metDays,"dias desde que nos conhecemos",1);
  $("bento").innerHTML=h})();
-function tickC(){var ms=new Date()-START,s=Math.floor(ms/1000);$("cd").textContent=Math.floor(s/86400);$("ch").textContent=Math.floor(s%86400/3600);$("cm").textContent=Math.floor(s%3600/60);$("cs").textContent=s%60}
+function tickC(){var ms=Math.max(0,new Date()-CH2),s=Math.floor(ms/1000);$("cd").textContent=Math.floor(s/86400);$("ch").textContent=Math.floor(s%86400/3600);$("cm").textContent=Math.floor(s%3600/60);$("cs").textContent=s%60}
 tickC();setInterval(tickC,1000);
 /* bars + carousel */
 var allPh=PHOTOS.map(function(p,i){return p}).sort(function(a,b){return a.d<b.d?-1:a.d>b.d?1:0});lists.pa=allPh;var fil="all",fl=[];
@@ -381,15 +385,15 @@ function rom(n){var r=[["X",10],["IX",9],["V",5],["IV",4],["I",1]],o="";r.forEac
 (function(){var by={},h="",y=2026,m=10,n=1,end=NOW.getFullYear()*12+NOW.getMonth();
  PHOTOS.forEach(function(p){var k=p.d.slice(0,7);(by[k]=by[k]||[]).push(p)});
  while(y*12+m<=end){var k=y+"-"+p2(m+1),c=(by[k]||[]).length;
-  h+="<button class='tr' data-ep='"+k+"'><span class='tn'>Capítulo "+rom(n)+"</span><span class='tt'>"+MN[m]+" de "+y+"</span><span class='dd'></span><span class='tp'>"+(c?c+(c>1?" pranchas":" prancha"):"em branco")+"</span></button>";
+  h+="<button class='tr' data-ep='"+k+"'><span class='tn'>Mês "+rom(n)+"</span><span class='tt'>"+MN[m]+" de "+y+"</span><span class='dd'></span><span class='tp'>"+(c?c+(c>1?" pranchas":" prancha"):"em branco")+"</span></button>";
   n++;m++;if(m>11){m=0;y++}}
- h+="<div class='tr fu'><span class='tn'>Capítulo "+rom(n)+"</span><span class='tt'>a ser escrito</span><span class='dd'></span><span class='tp'>em breve</span></div>";
+ h+="<div class='tr fu'><span class='tn'>Mês "+rom(n)+"</span><span class='tt'>a ser escrito</span><span class='dd'></span><span class='tp'>em breve</span></div>";
  $("eps").innerHTML=h;
  $("eps").addEventListener("click",function(e){var t=e.target;while(t&&t!==this&&!t.getAttribute("data-ep"))t=t.parentNode;if(!t||t===this)return;var k=t.getAttribute("data-ep"),b=document.querySelector("#bars [data-k='"+k+"']");if(b)b.click();else $("all").click();$("fotos").scrollIntoView()});
- var M=[["25 · JAN · 2026","Primeiro capítulo","Começamos a namorar."],["15 e 25 · TODO MÊS","Dias de festa","Duas comemorações por mês, todo mês."]],g="";
- M.forEach(function(x){g+="<div class='mq'><div class='d'>"+x[0]+"</div><b>"+x[1]+"</b><p>"+x[2]+"</p></div>"});$("mrq").innerHTML=g})();
+ var M=[["15 NOV 2025 a 14 NOV 2026","Capítulo I","O primeiro ano de nós dois. Toque para reler.",CH1URL],["A PARTIR DE 15 NOV 2026","Capítulo II","O segundo ano começou aqui. É este livro."],["15 e 25 · TODO MÊS","Dias de festa","Duas comemorações por mês, todo mês."]],g="";
+ M.forEach(function(x){g+=(x[3]?"<a class='mq' href='"+x[3]+"' style='text-decoration:none;color:inherit;display:block'>":"<div class='mq'>")+"<div class='d'>"+x[0]+"</div><b>"+x[1]+"</b><p>"+x[2]+"</p>"+(x[3]?"</a>":"</div>")});$("mrq").innerHTML=g})();
 /* ---------- cartão de empréstimo ---------- */
-(function(){var L=[],d=new Date(2026,10,1);var lim=new Date(NOW.getFullYear(),NOW.getMonth(),NOW.getDate());
+(function(){var L=[],d=new Date(2026,10,15);var lim=new Date(NOW.getFullYear(),NOW.getMonth(),NOW.getDate());
  while(d<=lim){var x=d.getDate();if(x===15||x===25)L.push(new Date(d));d.setDate(d.getDate()+1)}
  L=L.slice(-8);var h="",M3=["JAN","FEV","MAR","ABR","MAI","JUN","JUL","AGO","SET","OUT","NOV","DEZ"];
  L.forEach(function(x,i){h+="<div class='ln'><span class='st' style='--r:"+((i%3-1)*2.2)+"deg'>"+p2(x.getDate())+" "+M3[x.getMonth()]+" "+x.getFullYear()+"</span><em>Karla &amp; Vitinho</em></div>"});
